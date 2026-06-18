@@ -1,1 +1,0 @@
-# amidgigantejr.github.io
